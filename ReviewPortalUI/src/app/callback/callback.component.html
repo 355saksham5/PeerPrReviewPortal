@@ -1,0 +1,11 @@
+@if (errorMessage) {
+  <div class="spinner">
+    <p>{{ errorMessage }}</p>
+    <button mat-button (click)="retryLogin()">Try again</button>
+  </div>
+} @else {
+  <div class="spinner">
+    <mat-spinner [diameter]="50"></mat-spinner>
+    <span class="spinner-text">Entering the Arena...</span>
+  </div>
+}
